@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: test-rag-bug-database-config
+data:
+  VECTORDB_HOST: "test-rag-bug-database"
+  VECTORDB_PORT: "8000"
